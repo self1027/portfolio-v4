@@ -16,44 +16,6 @@ const flows: Record<string, Record<Language, string[][]>> = {
       ['Saved clip', 'Progress → output folder'],
     ],
   },
-  "/media/mermaid/ascii/fig-2.png": {
-    "pt-BR": [
-      [
-        "Captura",
-        "Vídeo → pixels RGBA"
-      ],
-      [
-        "Transferência",
-        "ArrayBuffer transferível"
-      ],
-      [
-        "Processamento",
-        "Worker: luminância + LUT"
-      ],
-      [
-        "Renderização",
-        "Canvas 2D na interface"
-      ]
-    ],
-    "en-US": [
-      [
-        "Capture",
-        "Video → RGBA pixels"
-      ],
-      [
-        "Transfer",
-        "Transferable ArrayBuffer"
-      ],
-      [
-        "Processing",
-        "Worker: luminance + LUT"
-      ],
-      [
-        "Rendering",
-        "Canvas 2D in the UI"
-      ]
-    ]
-  },
   "/media/mermaid/ttt/fig-1.png": {
     "pt-BR": [
       [
@@ -282,82 +244,6 @@ const flows: Record<string, Record<Language, string[][]>> = {
       ]
     ]
   },
-  "/media/mermaid/nobsdownloader/fig-1.png": {
-    "pt-BR": [
-      [
-        "Solicitação",
-        "URL e preset"
-      ],
-      [
-        "Processo-filho",
-        "spawn: yt-dlp"
-      ],
-      [
-        "Monitoramento",
-        "stdout / stderr e tamanho"
-      ],
-      [
-        "Entrega ou interrupção",
-        "Verifica limite de saída"
-      ]
-    ],
-    "en-US": [
-      [
-        "Request",
-        "URL and preset"
-      ],
-      [
-        "Child process",
-        "spawn: yt-dlp"
-      ],
-      [
-        "Monitoring",
-        "stdout / stderr and size"
-      ],
-      [
-        "Deliver or interrupt",
-        "Checks the output limit"
-      ]
-    ]
-  },
-  "/media/mermaid/nobsdownloader/fig-2.png": {
-    "pt-BR": [
-      [
-        "Entrada",
-        "Áudio em diretório temporário"
-      ],
-      [
-        "Transcodificação",
-        "FFmpeg em processo-filho"
-      ],
-      [
-        "Arquivo de saída",
-        "Formato e metadados"
-      ],
-      [
-        "Limpeza",
-        "Remove arquivos temporários"
-      ]
-    ],
-    "en-US": [
-      [
-        "Input",
-        "Audio in a temp directory"
-      ],
-      [
-        "Transcoding",
-        "FFmpeg child process"
-      ],
-      [
-        "Output file",
-        "Format and metadata"
-      ],
-      [
-        "Cleanup",
-        "Removes temporary files"
-      ]
-    ]
-  }
 };
 export const TechnicalDiagram: React.FC<{ id: string; caption: string }> = ({ id, caption }) => {
   const { language } = useI18n();

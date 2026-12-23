@@ -1,6 +1,6 @@
 # Portfolio v4
 
-**Idea:** "Cuido da parte que ninguém vê." The hero photo hides a portrait made of real Livro code, and a lens opens it. Each project is a world with its own color, typeface and something to play with.
+**Idea:** "Crio sistemas que não te acordam de madrugada." The hero photo hides a portrait made of real Livro code, and a lens opens it. Each project is a world with its own color, typeface and something to play with.
 
 ## Tokens (`src/styles.css`)
 
@@ -28,12 +28,12 @@
 | Paper against Livro race | Compares 5 min with 10 s at one scale |
 | Theme opens from its button | Cause and effect |
 
-`index.html` adds `.still` when the system asks for reduced motion, and the hero then offers a button to turn motion on. CSS and `prefersReducedMotion()` both read that class. No animation library.
+Motion is always on, by the owner's choice: the site ignores the system's reduced-motion setting and has no switch. No animation library.
 
 ## Content rules
 
 - Facts come from portfolio-v3 and the two CVs. Do not add numbers, clients or testimonials.
-- The Integra scene is real: `src/lib/vlibras.ts` calls the public VLibras translator and drives its official player in an iframe, with no backend. The player (about 20 MB) loads only when someone uses the text box. Sentences go one at a time and always end in punctuation, because the translator damages the last words without it.
+- The Integra scene is real: `src/lib/vlibras.ts` calls the public VLibras translator and drives its official player in an iframe, with no backend. The player (about 20 MB) loads right after the page, unless the visitor asked the browser to save data, and stays mounted behind the other projects. Sentences go one at a time and always end in punctuation, because the translator damages the last words without it.
 - Demos that simulate a project say so. The 5 min to 10 s figure is a reported operational estimate.
 - Every string exists in `pt-BR.json` and `en-US.json`.
 - `src/data/stack.ts` links a tool to a project only when that project's page names it.

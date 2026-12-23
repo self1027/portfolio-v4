@@ -10,7 +10,7 @@ import { IntegraScene } from './IntegraScene';
 import { LivroScene, MeganScene, TttScene } from './scenes';
 import { StackIcon } from './StackIcon';
 
-const worlds: Record<string, [LucideIcon, ComponentType]> = {
+const worlds: Record<string, [LucideIcon, ComponentType<{ active: boolean }>]> = {
   livro: [BookOpen, LivroScene], integra: [Hand, IntegraScene], 'megan-trimmer': [Scissors, MeganScene], 'infinity-ttt': [Grid3x3, TttScene],
 };
 
@@ -51,7 +51,19 @@ export function Projects({ zoom }: { zoom: Zoom }) {
     if (next === undefined) return;
     event.preventDefault(); pick(next); tabs.current[next]?.focus();
   };
-  const project = projects[now], Scene = worlds[project.id][1];
+  const stage = (project: Project) => {
+    const Scene = worlds[project.id][1], active = project === projects[now];
+    return (
+      <div key={project.id} data-world={project.id} inert={!active} style={{ '--from': origin } as React.CSSProperties}
+        {...(active && { id: 'stage', role: 'tabpanel', 'aria-labelledby': 'tab-' + project.id })}
+        className={'stage' + (!active ? ' is-parked' : now === before ? '' : ' is-opening')}>
+        <Info project={project} zoom={zoom} />
+        <div className="scene"><Scene active={active} /></div>
+      </div>
+    );
+  };
+  // Integra never leaves the page, and never moves in it: either would reload its avatar.
+  const integra = projects.find(item => item.id === 'integra')!;
   return (
     <section id="projects" className="projects">
       <h2>{t('projects.title')}</h2>
@@ -65,17 +77,10 @@ export function Projects({ zoom }: { zoom: Zoom }) {
         })}
       </div>
       <div className="stage-under" data-world={projects[before].id}>
-        <div key={project.id} id="stage" role="tabpanel" aria-labelledby={'tab-' + project.id} data-world={project.id}
-          className={'stage' + (now === before ? '' : ' is-opening')} style={{ '--from': origin } as React.CSSProperties}>
-          <Info project={project} zoom={zoom} />
-          <div className="scene"><Scene /></div>
-        </div>
+        {stage(integra)}
+        {projects[now] !== integra && stage(projects[now])}
       </div>
       <div className="also">
-        <h3>{t('projects.more')}</h3>
-        {[['ascii-cam', 'ASCII Cam'], ['nobsdownloader', 'NoBSDownloader']].map(([slug, name]) => (
-          <Link key={slug} to={'/projects/' + slug}><img src={`/media/${slug}.${slug === 'ascii-cam' ? 'webp' : 'png'}`} width={160} height={90} loading="lazy" alt="" /><span>{name}</span><ArrowRight size={18} strokeWidth={1.75} aria-hidden="true" /></Link>
-        ))}
         <a href="https://github.com/self1027" target="_blank" rel="noopener noreferrer"><span>{t('projects.profile')}</span><ArrowUpRight size={18} strokeWidth={1.75} aria-hidden="true" /></a>
       </div>
     </section>

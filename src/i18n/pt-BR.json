@@ -17,11 +17,10 @@
     "ctaProjects": "Ver projetos",
     "ctaResume": "Baixar currículo",
     "hello": "Oi, sou o Murilo.",
-    "claim": "Cuido da parte que ninguém vê.",
+    "claim": "Crio sistemas que não te acordam de madrugada.",
     "text": "Engenheiro da Computação e desenvolvedor backend com Node.js e TypeScript. Um dos meus sistemas organiza as denúncias da Vigilância Sanitária de Andradina.",
     "open": "Aberto a oportunidades em backend",
     "photoAlt": "Murilo Dias, de suéter preto, segurando uma caneta e olhando para o lado",
-    "motionOn": "Ligar as animações do site",
     "showCode": "Ver o código por trás",
     "showPhoto": "Ver a foto",
     "lensHint": "Atrás da foto há um retrato feito com código do Livro. Passe o mouse ou o dedo."
@@ -31,10 +30,9 @@
     "viewCaseStudy": "Ler estudo de caso",
     "viewCode": "Código",
     "viewDemo": "Demonstração",
-    "profile": "Perfil no GitHub",
+    "profile": "Ver mais no GitHub",
     "pick": "Escolha um projeto",
     "screen": "Ampliar a tela do projeto",
-    "more": "Também fiz",
     "next": "Próximo"
   },
   "experience": {

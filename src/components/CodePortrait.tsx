@@ -1,6 +1,5 @@
 import { useEffect, useRef, type PointerEvent } from 'react';
 import { fitCanvas, useFrame } from '../lib/useFrame';
-import { prefersReducedMotion } from '../lib/viewTransition';
 
 const PHOTO = '/media/murilo-cutout.webp';
 /** From Livro's Sequelize model; the full excerpt is on its case page. */
@@ -18,7 +17,7 @@ export function CodePortrait({ alt, view }: { alt?: string; view?: 'photo' | 'co
     if (!photo || !canvas.current?.clientWidth) return;
     const { context, width, height } = fitCanvas(canvas.current);
     const { width: w, height: h } = canvas.current;
-    const moving = performance.now() < movingUntil.current && !prefersReducedMotion();
+    const moving = performance.now() < movingUntil.current;
     const shift = moving ? Math.floor(performance.now() / 90) : 0, key = [w, h, shift].join();
     if (drawn.current === key) return;
     drawn.current = key;
@@ -30,7 +29,7 @@ export function CodePortrait({ alt, view }: { alt?: string; view?: 'photo' | 'co
       paint.drawImage(photo, 0, 0, w, h);
       const data = paint.getImageData(0, 0, w, h), { data: pixels } = data;
       for (let i = 0; i < pixels.length; i += 4) {
-        // Rec. 709 luminance, the same weights ASCII Cam uses.
+        // Rec. 709 luminance.
         const light = (pixels[i] * .2126 + pixels[i + 1] * .7152 + pixels[i + 2] * .0722) / 255;
         const inside = Math.max(0, pixels[i + 3] / 127.5 - 1);
         pixels[i + 3] = 255 * inside * Math.min(1, Math.max(.04, 1.06 - (light - .1) * 1.75));

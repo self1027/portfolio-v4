@@ -1,8 +1,7 @@
 import { useState } from 'react';
-import { ArrowDown, Code, Download, Image as ImageIcon, Play } from 'lucide-react';
+import { ArrowDown, Code, Download, Image as ImageIcon } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 import { Link } from '../lib/RouterContext';
-import { prefersReducedMotion } from '../lib/viewTransition';
 import { CodePortrait } from './CodePortrait';
 
 export const resume = { 'pt-BR': '/media/MuriloDias_CV.pdf', 'en-US': '/media/MuriloDias_Resume.pdf' };
@@ -20,10 +19,6 @@ export function Hero() {
           <a href={resume[language]} download className="button is-quiet"><Download size={18} strokeWidth={1.75} aria-hidden="true" />{t('hero.ctaResume')}</a>
         </div>
         <p className="open-to-work">{t('hero.open')}</p>
-        {prefersReducedMotion() && <button type="button" className="text-link motion-on" onClick={() => {
-          localStorage.setItem('murilo_portfolio_motion', 'on');
-          window.location.reload();
-        }}><Play size={18} strokeWidth={1.75} aria-hidden="true" />{t('hero.motionOn')}</button>}
       </div>
       <div className="hero-portrait">
         <CodePortrait alt={t('hero.photoAlt')} view={view} />

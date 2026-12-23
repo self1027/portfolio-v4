@@ -17,11 +17,10 @@
     "ctaProjects": "View projects",
     "ctaResume": "Download resume",
     "hello": "Hi, I’m Murilo.",
-    "claim": "I build the part nobody sees.",
+    "claim": "I build systems that don’t wake you up at 3 a.m.",
     "text": "Computer engineer and backend developer working with Node.js and TypeScript. One of my systems organizes complaints for the public health department in Andradina, Brazil.",
     "open": "Open to backend opportunities",
     "photoAlt": "Murilo Dias in a black sweater, holding a pen and looking to the side",
-    "motionOn": "Turn on site animations",
     "showCode": "See the code behind",
     "showPhoto": "See the photo",
     "lensHint": "Behind the photo is a portrait made of code from Livro. Move your mouse or finger."
@@ -31,10 +30,9 @@
     "viewCaseStudy": "Read case study",
     "viewCode": "Code",
     "viewDemo": "Demo",
-    "profile": "GitHub profile",
+    "profile": "See more on GitHub",
     "pick": "Choose a project",
     "screen": "Enlarge the project screen",
-    "more": "I also made",
     "next": "Next"
   },
   "experience": {

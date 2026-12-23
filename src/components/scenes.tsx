@@ -3,7 +3,6 @@ import { Pause, Play, RotateCcw } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 import { botMove, owner, readGame } from '../lib/game.ts';
 import { fitCanvas, useFrame } from '../lib/useFrame';
-import { prefersReducedMotion } from '../lib/viewTransition';
 
 const YEAR = 2026;
 const subjects = {
@@ -59,7 +58,7 @@ export function MeganScene() {
   const { language, t } = useI18n();
   const canvas = useRef<HTMLCanvasElement>(null);
   const [from, setFrom] = useState(1), [to, setTo] = useState(4.5);
-  const [paused, setPaused] = useState(prefersReducedMotion);
+  const [paused, setPaused] = useState(false);
   const seconds = (value: number) => value.toLocaleString(language, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' s';
   useFrame(canvas, time => {
     const { context, width, height } = fitCanvas(canvas.current!);

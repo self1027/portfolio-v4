@@ -3,7 +3,6 @@ import { ArrowRight, RotateCcw } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 import { Link } from '../lib/RouterContext';
 import { fitCanvas, useFrame } from '../lib/useFrame';
-import { prefersReducedMotion } from '../lib/viewTransition';
 
 const RECORDS = 400;
 const clock = (seconds: number) => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0');
@@ -16,7 +15,7 @@ export function Race() {
   const paper = useRef<HTMLElement>(null), system = useRef<HTMLElement>(null);
   const [status, setStatus] = useState<'idle' | 'running' | 'done'>('idle');
   const start = () => {
-    run.current = { target: 300 + Math.floor(Math.random() * 99), elapsed: prefersReducedMotion() ? 10 : 0, last: performance.now() };
+    run.current = { target: 300 + Math.floor(Math.random() * 99), elapsed: 0, last: performance.now() };
     setStatus('running');
   };
   useEffect(() => {

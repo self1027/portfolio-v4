@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
-import { prefersReducedMotion, withViewTransition } from './viewTransition';
+import { withViewTransition } from './viewTransition';
 interface RouterContextType { path: string; navigate: (to: string) => void; currentRoute: string; }
 const RouterContext = createContext<RouterContextType | null>(null);
 const currentLocation = () => window.location.pathname + window.location.search + window.location.hash;
@@ -15,7 +15,7 @@ export const RouterProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const focusTarget = id ? element : element.querySelector<HTMLElement>('h1') || element;
     if (!focusTarget.hasAttribute('tabindex')) focusTarget.setAttribute('tabindex', '-1');
     focusTarget.focus({ preventScroll: true });
-    if (id) element.scrollIntoView({ behavior: instant || prefersReducedMotion() ? 'instant' : 'smooth', block: 'start' });
+    if (id) element.scrollIntoView({ behavior: instant ? 'instant' : 'smooth', block: 'start' });
     else window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
   const navigate = useCallback((to: string) => {

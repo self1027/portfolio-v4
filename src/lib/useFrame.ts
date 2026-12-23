@@ -1,16 +1,14 @@
 import { useEffect, useRef, type RefObject } from 'react';
-import { prefersReducedMotion } from './viewTransition';
 
-/** Runs `draw(seconds)` at ~30 fps while the element is on screen; reduced motion or `paused` gets still frames. */
+/** Runs `draw(seconds)` at ~30 fps while the element is on screen; `paused` gets still frames. */
 export function useFrame(element: RefObject<HTMLElement | null>, draw: (time: number) => void, paused = false) {
   const latest = useRef(draw);
   useEffect(() => {
     latest.current = draw;
-    if (paused || prefersReducedMotion()) draw(10);
+    if (paused) draw(10);
   });
   useEffect(() => {
     if (!element.current) return;
-    const still = paused || prefersReducedMotion();
     let frame = 0, last = 0, time = 0;
     const tick = (now: number) => {
       frame = requestAnimationFrame(tick);
@@ -21,11 +19,11 @@ export function useFrame(element: RefObject<HTMLElement | null>, draw: (time: nu
     };
     const observer = new IntersectionObserver(([entry]) => {
       cancelAnimationFrame(frame); last = 0;
-      if (entry.isIntersecting && !still) frame = requestAnimationFrame(tick);
+      if (entry.isIntersecting && !paused) frame = requestAnimationFrame(tick);
     });
     observer.observe(element.current);
     // Still frames: draw past the intro, and again when the size changes.
-    const resize = new ResizeObserver(() => { if (still) latest.current(10); });
+    const resize = new ResizeObserver(() => { if (paused) latest.current(10); });
     resize.observe(element.current);
     return () => { cancelAnimationFrame(frame); observer.disconnect(); resize.disconnect(); };
   }, [element, paused]);

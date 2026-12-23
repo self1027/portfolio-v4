@@ -29,8 +29,6 @@
       try {
         var savedTheme = localStorage.getItem('murilo_portfolio_theme');
         var darkTheme = savedTheme === 'dark' || (savedTheme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
-        // Follows the system's reduced-motion setting until the visitor turns motion on in the hero.
-        document.documentElement.classList.toggle('still', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('murilo_portfolio_motion') !== 'on');
         document.documentElement.classList.toggle('dark', darkTheme);
         document.documentElement.style.colorScheme = darkTheme ? 'dark' : 'light';
         document.querySelector('meta[name="theme-color"]').content = darkTheme ? '#0f181c' : '#f5f7f7';
