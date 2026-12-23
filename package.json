@@ -1,0 +1,33 @@
+{
+  "name": "portfolio-v4",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3004",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "lint": "tsc --noEmit",
+    "test": "node --test src/lib/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/big-shoulders": "^5.3.1",
+    "@fontsource-variable/fredoka": "^5.3.1",
+    "@fontsource-variable/gabarito": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "@fontsource/zilla-slab": "^5.3.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

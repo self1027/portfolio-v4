@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Murilo Dias | Backend Developer · Node.js &amp; TypeScript</title>
+    <meta name="description" content="Sou Murilo Dias, engenheiro da computação e desenvolvedor backend com Node.js e TypeScript. Aqui você encontra meus projetos, experiência e estudos de caso." />
+    <meta name="theme-color" content="#0f181c" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="author" content="Murilo Dias" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Murilo Dias — Portfolio" />
+    <meta property="og:title" content="Murilo Dias | Backend Developer Node.js" />
+    <meta property="og:description" content="Sou Murilo Dias, engenheiro da computação e desenvolvedor backend com Node.js e TypeScript. Aqui você encontra meus projetos, experiência e estudos de caso." />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    
+    <!-- Twitter/Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Murilo Dias | Backend Developer Node.js" />
+    <meta name="twitter:description" content="I’m Murilo Dias, a computer engineer and backend developer working with Node.js and TypeScript. Explore my projects, experience and case studies." />
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon-light.svg" />
+    
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('murilo_portfolio_theme');
+        var darkTheme = savedTheme === 'dark' || (savedTheme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        // Follows the system's reduced-motion setting until the visitor turns motion on in the hero.
+        document.documentElement.classList.toggle('still', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('murilo_portfolio_motion') !== 'on');
+        document.documentElement.classList.toggle('dark', darkTheme);
+        document.documentElement.style.colorScheme = darkTheme ? 'dark' : 'light';
+        document.querySelector('meta[name="theme-color"]').content = darkTheme ? '#0f181c' : '#f5f7f7';
+        document.querySelector('link[rel="icon"]').href = darkTheme ? '/favicon-dark.svg' : '/favicon-light.svg';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <noscript>Este portfólio usa JavaScript. Contato: <a href="mailto:diasmurilo02@gmail.com">diasmurilo02@gmail.com</a> · <a href="/media/MuriloDias_CV.pdf">Currículo PDF</a> · <a href="https://github.com/self1027">GitHub</a>.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

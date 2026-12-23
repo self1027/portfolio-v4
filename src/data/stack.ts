@@ -1,0 +1,20 @@
+/** Tools shown on each project. The skills section reads skills.ts. `projects` lists only the projects whose own page names the tool. */
+export const stack: { name: string; logo: string; projects: string[] }[] = [
+  { name: 'Node.js', logo: 'node', projects: ['livro', 'integra', 'infinity-ttt'] },
+  { name: 'TypeScript', logo: 'typescript', projects: ['megan-trimmer', 'infinity-ttt'] },
+  { name: 'JavaScript', logo: 'javascript', projects: ['integra'] },
+  { name: 'Express', logo: 'express', projects: ['integra', 'infinity-ttt'] },
+  { name: 'Socket.io', logo: 'socketio', projects: ['infinity-ttt'] },
+  { name: 'MySQL', logo: 'mysql', projects: ['livro'] },
+  { name: 'Sequelize', logo: 'sequelize', projects: ['livro'] },
+  { name: 'FFmpeg', logo: 'ffmpeg', projects: ['integra', 'megan-trimmer'] },
+  { name: 'Nginx', logo: 'nginx', projects: ['livro'] },
+  { name: 'PM2', logo: 'pm2', projects: ['livro'] },
+  { name: 'EJS', logo: 'ejs', projects: ['livro'] },
+  { name: 'Chart.js', logo: 'chartjs', projects: ['livro'] },
+  { name: 'Electron', logo: 'electron', projects: ['megan-trimmer'] },
+  { name: 'Python', logo: 'python', projects: ['integra'] },
+  { name: 'Unity', logo: 'unity', projects: ['integra'] },
+  { name: 'WebGL', logo: 'webgl', projects: ['integra'] },
+  { name: 'Linux', logo: 'linux', projects: ['livro'] },
+];

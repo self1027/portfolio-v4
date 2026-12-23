@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Murilo Dias — home",
+    "main": "Main navigation",
+    "lightMode": "Switch to light theme",
+    "darkMode": "Switch to dark theme",
+    "skip": "Skip to content",
+    "about": "About",
+    "stack": "Tech"
+  },
+  "hero": {
+    "ctaProjects": "View projects",
+    "ctaResume": "Download resume",
+    "hello": "Hi, I’m Murilo.",
+    "claim": "I build the part nobody sees.",
+    "text": "Computer engineer and backend developer working with Node.js and TypeScript. One of my systems organizes complaints for the public health department in Andradina, Brazil.",
+    "open": "Open to backend opportunities",
+    "photoAlt": "Murilo Dias in a black sweater, holding a pen and looking to the side",
+    "motionOn": "Turn on site animations",
+    "showCode": "See the code behind",
+    "showPhoto": "See the photo",
+    "lensHint": "Behind the photo is a portrait made of code from Livro. Move your mouse or finger."
+  },
+  "projects": {
+    "title": "Four projects to play with",
+    "viewCaseStudy": "Read case study",
+    "viewCode": "Code",
+    "viewDemo": "Demo",
+    "profile": "GitHub profile",
+    "pick": "Choose a project",
+    "screen": "Enlarge the project screen",
+    "more": "I also made",
+    "next": "Next"
+  },
+  "experience": {
+    "title": "Where I’ve worked",
+    "details": "See what I did",
+    "education": "Computer Engineering",
+    "school": "UniSALESIANO, Araçatuba",
+    "eduPeriod": "Graduated in December 2026",
+    "eduText": "Integra was my graduation project, built with Victor Hugo, and received academic distinction."
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "subtitle": "I’m looking for a backend role with Node.js and TypeScript. Write to me by email or on LinkedIn.",
+    "emailAction": "Write an email",
+    "copyError": "Could not copy. Select the address above.",
+    "emailSubject": "Backend development opportunity",
+    "copied": "Email copied.",
+    "copyEmail": "Copy email"
+  },
+  "footer": {
+    "tagline": "Made by Murilo Dias in Andradina, Brazil.",
+    "backToTop": "Back to top"
+  },
+  "caseStudy": {
+    "backToProjects": "Back to projects",
+    "overview": "Overview",
+    "problem": "The problem",
+    "decision": "Architecture",
+    "code": "Implementation",
+    "tradeoffs": "Choices and limits",
+    "result": "Results",
+    "nextProject": "Next project",
+    "prevProject": "Previous project",
+    "copySnippet": "Copy code",
+    "snippetCopied": "Code copied.",
+    "context": "Context",
+    "decisionSummary": "Key decision",
+    "resultSummary": "Outcome and limits",
+    "navigate": "In this case study",
+    "navigation": "Project navigation",
+    "preview": "Project interface",
+    "codeNote": "These excerpts show parts of the implementation. The complete code is in the repository.",
+    "copyError": "Could not copy the code. Select the excerpt and copy it manually.",
+    "copied": "Copied",
+    "copy": "Copy",
+    "source": "Code on GitHub",
+    "demo": "Open demo",
+    "howItWorks": "How it works"
+  },
+  "notFound": {
+    "title": "Page not found.",
+    "description": "There’s no page at this address. Go back to the projects to continue.",
+    "action": "View projects"
+  },
+  "livro": {
+    "title": "Complaint register",
+    "register": "Register",
+    "repeat": "Repeat",
+    "saved": "registered.",
+    "rejected": "rejected: year and number already exist.",
+    "ok": "Registered",
+    "no": "Rejected",
+    "hint": "Try repeating a protocol. Livro’s database rejects two records with the same year and number. Fictional data."
+  },
+  "integra": {
+    "label": "Write something in place of speech",
+    "sentence": "The meeting starts at nine in the main room and everyone is welcome to join",
+    "send": "Speak",
+    "idle": "The avatar is waiting for you to speak.",
+    "speaking": "In the queue:",
+    "note": "A simulation of the block queue. Translation into Libras, Brazilian Sign Language, happens in the real project with the VLibras avatar.",
+    "avatar": "VLibras avatar wearing a blue shirt with the Libras symbol"
+  },
+  "megan": {
+    "alt": "Preview of an animated sunset and the frame strip with the chosen part",
+    "start": "Start",
+    "end": "End",
+    "length": "Clip length",
+    "note": "Move the marks. The preview loops only the part you chose."
+  },
+  "ttt": {
+    "board": "Board",
+    "cell": "Cell",
+    "empty": "empty",
+    "leaving": "next to leave",
+    "you": "You",
+    "bot": "Murilo (bot)",
+    "yourTurn": "Your turn.",
+    "botTurn": "Let me think...",
+    "youWin": "You won. Nice!",
+    "botWin": "I won. Rematch?",
+    "restart": "Play again",
+    "note": "Each player keeps only three marks. The faded one leaves next."
+  },
+  "race": {
+    "title": "From 5 minutes to 10 seconds",
+    "text": "The time it takes to find an older case at the public health department, on paper and in Livro.",
+    "alt": "Grid of 400 records. The paper search reads one at a time and Livro marks the right record directly.",
+    "paper": "On paper",
+    "system": "In Livro",
+    "again": "Find another record",
+    "note": "Reported operational estimate comparing the two workflows. The animation runs 30 times faster.",
+    "done": "Livro found it at 10 seconds. Paper took 5 minutes.",
+    "case": "How Livro works"
+  },
+  "stack": {
+    "title": "What I work with",
+    "text": "No tool puts a system online by itself. Pick one to see what it works with.",
+    "with": "works together with",
+    "used": "I used it in"
+  },
+  "about": {
+    "title": "Who Murilo is",
+    "p1": "I’m a computer engineer with a degree from UniSALESIANO, and I live in Andradina, in the state of São Paulo, Brazil.",
+    "p2": "I like to talk to the people who will use a system before I write code. That is how it went with the health inspectors, and Livro came out of those conversations.",
+    "english": "Advanced English (C1)",
+    "photoAlt": "Murilo Dias smiling in a meeting"
+  },
+  "lightbox": {
+    "close": "Close image"
+  }
+}

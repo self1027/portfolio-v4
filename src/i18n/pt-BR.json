@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "contact": "Contato",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "home": "Murilo Dias — início",
+    "main": "Navegação principal",
+    "lightMode": "Ativar tema claro",
+    "darkMode": "Ativar tema escuro",
+    "skip": "Ir para o conteúdo",
+    "about": "Sobre",
+    "stack": "Tecnologias"
+  },
+  "hero": {
+    "ctaProjects": "Ver projetos",
+    "ctaResume": "Baixar currículo",
+    "hello": "Oi, sou o Murilo.",
+    "claim": "Cuido da parte que ninguém vê.",
+    "text": "Engenheiro da Computação e desenvolvedor backend com Node.js e TypeScript. Um dos meus sistemas organiza as denúncias da Vigilância Sanitária de Andradina.",
+    "open": "Aberto a oportunidades em backend",
+    "photoAlt": "Murilo Dias, de suéter preto, segurando uma caneta e olhando para o lado",
+    "motionOn": "Ligar as animações do site",
+    "showCode": "Ver o código por trás",
+    "showPhoto": "Ver a foto",
+    "lensHint": "Atrás da foto há um retrato feito com código do Livro. Passe o mouse ou o dedo."
+  },
+  "projects": {
+    "title": "Quatro projetos para mexer",
+    "viewCaseStudy": "Ler estudo de caso",
+    "viewCode": "Código",
+    "viewDemo": "Demonstração",
+    "profile": "Perfil no GitHub",
+    "pick": "Escolha um projeto",
+    "screen": "Ampliar a tela do projeto",
+    "more": "Também fiz",
+    "next": "Próximo"
+  },
+  "experience": {
+    "title": "Por onde passei",
+    "details": "Ver o que fiz",
+    "education": "Engenharia da Computação",
+    "school": "UniSALESIANO, Araçatuba",
+    "eduPeriod": "Concluído em dezembro de 2026",
+    "eduText": "O Integra foi meu TCC, feito com Victor Hugo, e recebeu destaque acadêmico."
+  },
+  "contact": {
+    "title": "Vamos conversar?",
+    "subtitle": "Procuro uma vaga em backend com Node.js e TypeScript. Me escreva por e-mail ou pelo LinkedIn.",
+    "emailAction": "Escrever um e-mail",
+    "copyError": "Não foi possível copiar. Selecione o endereço acima.",
+    "emailSubject": "Oportunidade em desenvolvimento backend",
+    "copied": "E-mail copiado.",
+    "copyEmail": "Copiar e-mail"
+  },
+  "footer": {
+    "tagline": "Feito por Murilo Dias em Andradina, SP.",
+    "backToTop": "Voltar ao início"
+  },
+  "caseStudy": {
+    "backToProjects": "Voltar aos projetos",
+    "overview": "Resumo",
+    "problem": "O problema",
+    "decision": "Arquitetura",
+    "code": "Implementação",
+    "tradeoffs": "Escolhas e limites",
+    "result": "Resultados",
+    "nextProject": "Próximo projeto",
+    "prevProject": "Projeto anterior",
+    "copySnippet": "Copiar código",
+    "snippetCopied": "Código copiado.",
+    "context": "Contexto",
+    "decisionSummary": "Escolha principal",
+    "resultSummary": "Resultado e limites",
+    "navigate": "Neste estudo de caso",
+    "navigation": "Navegação entre projetos",
+    "preview": "Interface do projeto",
+    "codeNote": "Os trechos abaixo mostram partes da implementação. O código completo está no repositório.",
+    "copyError": "Não foi possível copiar o código. Selecione o trecho e copie manualmente.",
+    "copied": "Copiado",
+    "copy": "Copiar",
+    "source": "Código no GitHub",
+    "demo": "Abrir demonstração",
+    "howItWorks": "Como funciona"
+  },
+  "notFound": {
+    "title": "Página não encontrada.",
+    "description": "Não encontrei uma página neste endereço. Volte aos projetos para continuar.",
+    "action": "Ver projetos"
+  },
+  "livro": {
+    "title": "Registro de denúncias",
+    "register": "Registrar",
+    "repeat": "Repetir",
+    "saved": "registrado.",
+    "rejected": "recusado: ano e número já existem.",
+    "ok": "Registrado",
+    "no": "Recusado",
+    "hint": "Tente repetir um protocolo. O banco do Livro recusa dois registros com o mesmo ano e número. Dados fictícios."
+  },
+  "integra": {
+    "label": "Escreva algo no lugar da fala",
+    "sentence": "A reunião começa às nove horas na sala principal e todas as pessoas podem participar",
+    "send": "Falar",
+    "idle": "O avatar aguarda sua fala.",
+    "speaking": "Na fila:",
+    "note": "Simulação da fila de blocos. A tradução para Libras acontece no projeto real, com o avatar do VLibras.",
+    "avatar": "Avatar do VLibras, de camisa azul com o símbolo de Libras"
+  },
+  "megan": {
+    "alt": "Prévia de um pôr do sol animado e a tira de quadros com o trecho escolhido",
+    "start": "Início",
+    "end": "Fim",
+    "length": "Duração do corte",
+    "note": "Mova as marcas. A prévia repete só o trecho escolhido."
+  },
+  "ttt": {
+    "board": "Tabuleiro",
+    "cell": "Casa",
+    "empty": "vazia",
+    "leaving": "próxima a sair",
+    "you": "Você",
+    "bot": "Murilo (robô)",
+    "yourTurn": "Sua vez.",
+    "botTurn": "Deixa eu pensar...",
+    "youWin": "Você ganhou. Boa!",
+    "botWin": "Ganhei. Quer revanche?",
+    "restart": "Jogar de novo",
+    "note": "Cada jogador só mantém três peças. A apagada é a próxima a sair."
+  },
+  "race": {
+    "title": "De 5 minutos para 10 segundos",
+    "text": "É o tempo para achar um atendimento antigo na Vigilância Sanitária, no papel e no Livro.",
+    "alt": "Grade de 400 registros. A busca em papel lê um por um e o Livro marca o registro certo direto.",
+    "paper": "No papel",
+    "system": "No Livro",
+    "again": "Procurar outro registro",
+    "note": "Estimativa operacional relatada, que compara os dois fluxos de trabalho. A animação roda 30 vezes mais rápido.",
+    "done": "O Livro achou aos 10 segundos. O papel, aos 5 minutos.",
+    "case": "Como o Livro funciona"
+  },
+  "stack": {
+    "title": "Com o que eu trabalho",
+    "text": "Uma tecnologia sozinha não coloca um sistema no ar. Escolha uma e veja com quais ela trabalha.",
+    "with": "trabalha junto com",
+    "used": "Usei em"
+  },
+  "about": {
+    "title": "Quem é o Murilo",
+    "p1": "Sou engenheiro da computação, formado pelo UniSALESIANO, e moro em Andradina, no interior de São Paulo.",
+    "p2": "Gosto de conversar com quem vai usar o sistema antes de escrever código. Foi assim com os fiscais da Vigilância Sanitária, e o Livro nasceu dessas conversas.",
+    "english": "Inglês avançado (C1)",
+    "photoAlt": "Murilo Dias sorrindo em uma reunião"
+  },
+  "lightbox": {
+    "close": "Fechar imagem"
+  }
+}
