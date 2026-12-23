@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import { Mic, Pause, Play, RotateCcw } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Pause, Play, RotateCcw } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 import { botMove, owner, readGame } from '../lib/game.ts';
 import { fitCanvas, useFrame } from '../lib/useFrame';
@@ -32,37 +32,6 @@ export function LivroScene() {
         <button type="button" className="button is-quiet" onClick={() => setResult({ saved: false, number: latest, attempt })}>{t('livro.repeat')} {protocol(latest)}</button>
       </div>
       <p className="note" role="status">{result ? `${protocol(result.number)} ${t(result.saved ? 'livro.saved' : 'livro.rejected')}` : t('livro.hint')}</p>
-    </div>
-  );
-}
-
-/** Integra: accepted text travels in blocks of up to six words, twelve at most, one at a time. */
-export function IntegraScene() {
-  const { t } = useI18n();
-  const [text, setText] = useState<string>(t('integra.sentence'));
-  const [blocks, setBlocks] = useState<string[]>([]);
-  useEffect(() => {
-    if (!blocks.length) return;
-    const timer = setTimeout(() => setBlocks(blocks.slice(1)), 1700);
-    return () => clearTimeout(timer);
-  }, [blocks]);
-  const speaking = blocks.length > 0;
-  return (
-    <div className={speaking ? 'talk is-speaking' : 'talk'}>
-      <p className="bubble" role="status"><span key={blocks.length}>{blocks[0] ?? t('integra.idle')}</span></p>
-      <img src="/media/vlibras-avatar.webp" width={304} height={623} alt={t('integra.avatar')} key={'avatar' + blocks.length} />
-      <ol className="queue" aria-label={t('integra.speaking')}>{blocks.slice(1).map((block, i) => <li key={blocks.length - i}>{block}</li>)}</ol>
-      <form onSubmit={event => {
-        event.preventDefault();
-        const words = text.trim().split(/\s+/).filter(Boolean);
-        setBlocks(Array.from({ length: Math.min(12, Math.ceil(words.length / 6)) }, (_, i) => words.slice(i * 6, i * 6 + 6).join(' ')));
-      }}>
-        <label htmlFor="speech">{t('integra.label')}</label>
-        <div><input id="speech" value={text} maxLength={400} autoComplete="off" onChange={event => setText(event.target.value)} />
-          <button type="submit" className="button"><Mic size={18} strokeWidth={1.75} aria-hidden="true" />{t('integra.send')}</button></div>
-        <div className="wave" aria-hidden="true">{Array.from({ length: 28 }, (_, i) => <i key={i} style={{ '--h': .25 + Math.abs(Math.sin(i * 1.7)) * .75, '--i': i } as CSSProperties} />)}</div>
-        <p className="note">{t('integra.note')}</p>
-      </form>
     </div>
   );
 }

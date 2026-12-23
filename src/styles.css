@@ -138,13 +138,20 @@ main:focus, h1:focus, section:focus { outline: none; }
 .stamp.is-ok { color: #1f5646; } .stamp.is-no { color: #c22a1f; rotate: 7deg; }
 .ledger .note { margin-top: 18px; min-height: 3em; }
 
-/* Integra: speech enters the queue, the avatar takes one block at a time */
+/* Integra: sentences wait in the queue, the VLibras avatar signs one at a time */
+.stage[data-world='integra'] { overflow-x: clip; }
 .talk { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 290px); grid-template-rows: auto 1fr auto; column-gap: 28px; }
-.talk > img { grid-area: 1 / 2 / 4 / 3; align-self: end; width: 100%; margin-bottom: calc(clamp(40px, 5vw, 76px) * -1); transform-origin: 50% 100%; }
-.is-speaking > img { animation: nod .5s var(--pop); }
+.avatar { grid-area: 1 / 2 / 4 / 3; position: relative; z-index: 1; align-self: end; margin-bottom: calc(clamp(40px, 5vw, 76px) * -1); pointer-events: none; }
+.avatar img { display: block; width: 100%; transition: opacity .3s .5s; }
+/* Wider than the picture, so the arms have room to sign. */
+.avatar iframe { position: absolute; inset: auto -26% 0; width: 152%; height: 107%; border: 0; opacity: 0; color-scheme: light; transition: opacity .3s .4s; }
+.is-live img { opacity: 0; }
+.is-live iframe { opacity: 1; }
 .bubble { position: relative; min-height: 4.6em; display: grid; align-content: center; padding: 22px 28px; border-radius: 28px; background: #fff; color: #141d42; font: 600 clamp(1.3rem, 2.1vw, 1.9rem)/1.2 'Fredoka Variable', sans-serif; }
 .bubble::after { content: ''; position: absolute; right: -20px; top: 54%; border: 14px solid transparent; border-left-color: #fff; border-right: 0; border-left-width: 22px; }
-.bubble span { animation: rise .4s var(--out); }
+.bubble p { animation: rise .4s var(--out); }
+.bubble .gloss { margin-top: 12px; font: 600 .875rem/1.5 'JetBrains Mono', monospace; }
+.gloss span { opacity: .6; transition: opacity .2s; } .gloss .is-done { opacity: 1; } .gloss .is-now { opacity: 1; box-shadow: inset 0 -.45em var(--w); }
 .queue { display: grid; align-content: start; gap: 8px; padding: 16px 0; min-height: 132px; }
 .queue li { justify-self: start; padding: 8px 18px; border-radius: 18px; background: #ffffff8c; font-weight: 500; animation: rise .4s var(--out); }
 .talk label { display: block; font-weight: 600; margin-bottom: 8px; }
@@ -302,7 +309,6 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 @keyframes push { from { transform: translateY(-56px); } }
 @keyframes ink { from { background: #ffe07a; } }
 @keyframes stamp { from { opacity: 0; scale: 1.9; } }
-@keyframes nod { from { transform: rotate(-3deg) scaleY(.97); } }
 @keyframes wave { to { transform: scaleY(var(--h)); } }
 @keyframes ink-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes zoom { from { opacity: 0; scale: .95; } }
@@ -341,7 +347,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
   .tool { width: 52px; } .brand span { font-size: 1rem; }
   .skill-row { grid-template-columns: minmax(0, 1fr); padding: 26px 0; } .skill-row button { padding-right: 12px; }
   .talk { grid-template-columns: minmax(0, 1fr) 128px; column-gap: 20px; }
-  .talk > img { grid-area: 1 / 2 / 3 / 3; margin: 0; } .talk form { grid-column: 1 / -1; }
+  .avatar { grid-area: 1 / 2 / 3 / 3; margin: 0; } .talk form { grid-column: 1 / -1; }
   .bubble { padding: 18px; border-radius: 20px; }
   .ledger li { gap: 12px; font-size: 1.05rem; line-height: 1.15; }
   .ledger .button { width: 100%; }

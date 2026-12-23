@@ -100,12 +100,16 @@
     "hint": "Try repeating a protocol. Livro’s database rejects two records with the same year and number. Fictional data."
   },
   "integra": {
-    "label": "Write something in place of speech",
-    "sentence": "The meeting starts at nine in the main room and everyone is welcome to join",
-    "send": "Speak",
-    "idle": "The avatar is waiting for you to speak.",
+    "label": "Write in Portuguese",
+    "sentence": "A reunião começa às nove horas. Todas as pessoas podem participar.",
+    "send": "Translate",
+    "idle": "The avatar is waiting for your sentence.",
     "speaking": "In the queue:",
-    "note": "A simulation of the block queue. Translation into Libras, Brazilian Sign Language, happens in the real project with the VLibras avatar.",
+    "gloss": "Signs in the current sentence",
+    "loading": "Calling the avatar:",
+    "noPlayer": "The VLibras avatar did not load. Try again.",
+    "noTranslation": "VLibras did not answer. Try again.",
+    "note": "The translator and avatar come from VLibras, a Brazilian public service that receives the text you write. It translates Portuguese into Libras automatically and can make mistakes.",
     "avatar": "VLibras avatar wearing a blue shirt with the Libras symbol"
   },
   "megan": {

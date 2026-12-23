@@ -33,6 +33,7 @@
 ## Content rules
 
 - Facts come from portfolio-v3 and the two CVs. Do not add numbers, clients or testimonials.
+- The Integra scene is real: `src/lib/vlibras.ts` calls the public VLibras translator and drives its official player in an iframe, with no backend. The player (about 20 MB) loads only when someone uses the text box. Sentences go one at a time and always end in punctuation, because the translator damages the last words without it.
 - Demos that simulate a project say so. The 5 min to 10 s figure is a reported operational estimate.
 - Every string exists in `pt-BR.json` and `en-US.json`.
 - `src/data/stack.ts` links a tool to a project only when that project's page names it.
@@ -40,4 +41,4 @@
 
 ## Checks
 
-`npm run build` (types and bundle) and `npm test` (game rules). The host must serve `index.html` for `/projects/*`.
+`npm run build` (types and bundle) and `npm test` (game rules). `vercel.json` serves `index.html` for `/projects/*`.

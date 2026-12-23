@@ -6,7 +6,8 @@ import { useI18n } from '../i18n/I18nContext';
 import { Link } from '../lib/RouterContext';
 import type { Project } from '../types';
 import type { Zoom } from './Lightbox';
-import { IntegraScene, LivroScene, MeganScene, TttScene } from './scenes';
+import { IntegraScene } from './IntegraScene';
+import { LivroScene, MeganScene, TttScene } from './scenes';
 import { StackIcon } from './StackIcon';
 
 const worlds: Record<string, [LucideIcon, ComponentType]> = {

@@ -100,12 +100,16 @@
     "hint": "Tente repetir um protocolo. O banco do Livro recusa dois registros com o mesmo ano e número. Dados fictícios."
   },
   "integra": {
-    "label": "Escreva algo no lugar da fala",
-    "sentence": "A reunião começa às nove horas na sala principal e todas as pessoas podem participar",
-    "send": "Falar",
-    "idle": "O avatar aguarda sua fala.",
+    "label": "Escreva em português",
+    "sentence": "A reunião começa às nove horas. Todas as pessoas podem participar.",
+    "send": "Traduzir",
+    "idle": "O avatar aguarda sua frase.",
     "speaking": "Na fila:",
-    "note": "Simulação da fila de blocos. A tradução para Libras acontece no projeto real, com o avatar do VLibras.",
+    "gloss": "Sinais da frase atual",
+    "loading": "Chamando o avatar:",
+    "noPlayer": "O avatar do VLibras não carregou. Tente de novo.",
+    "noTranslation": "O VLibras não respondeu. Tente de novo.",
+    "note": "O tradutor e o avatar são os do VLibras, serviço público que recebe o texto que você escrever. A tradução é automática e pode errar.",
     "avatar": "Avatar do VLibras, de camisa azul com o símbolo de Libras"
   },
   "megan": {
